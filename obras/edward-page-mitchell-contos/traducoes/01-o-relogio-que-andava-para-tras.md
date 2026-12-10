@@ -14,9 +14,9 @@ Sua tataravó (1599–1642) era uma mulher da Holanda que se casou com um refugi
 
 Ficamos cansados de ouvir essa história de família. Talvez tenha sido a repetição constante e a persistência implacável com que aquelas datas eram marteladas em nossos ouvidos juvenis que nos tornaram céticos. Como eu disse, dávamos pouco crédito aos antepassados de Tia Gertrude. Pareciam altamente improváveis. Em nossa opinião particular, as bisavós, avós e companhia eram puro mito, e a própria Tia Gertrude havia sido a protagonista de todas as aventuras que lhes atribuía, atravessando os séculos enquanto gerações de contemporâneos seguiam o caminho de toda a carne.
 
-No primeiro patamar da escadaria quadrada da mansão erguia-se um alto relógio holandês. A caixa tinha mais de dois metros e meio de altura, feita de uma madeira vermelho-escura, que não era mogno, curiosamente embutida em prata. Não era uma peça de mobiliário comum. Cerca de cem anos atrás, floresceu na cidade de Brunswick um relojoeiro chamado Cary, artífice industrioso e hábil. Poucas casas abastadas daquele trecho da costa deixavam de possuir um relógio de Cary. Mas o relógio de Tia Gertrude já marcava as horas e os minutos dois séculos inteiros antes de o artesão de Brunswick nascer. Estava em funcionamento quando Guilherme, o Taciturno, rompeu os diques para socorrer Leiden.[^nt2] O nome do fabricante, Jan Lipperdam, e a data, 1572, ainda eram legíveis em largas letras e algarismos negros que atravessavam todo o mostrador. As obras-primas de Cary pareciam plebeias e recentes ao lado daquele antigo aristocrata. A lua holandesa, rechonchuda e alegre, feita para exibir as fases sobre uma paisagem de moinhos de vento e pôlderes, fora pintada com perícia. Mão habilidosa havia talhado o ornamento sombrio no topo: uma caveira traspassada por uma espada de dois gumes. Como todos os relógios do século XVI, não tinha pêndulo. Um simples escape de Van Wyck regulava a descida dos pesos até o fundo da caixa alta.
+No primeiro patamar da escadaria quadrada da mansão erguia-se um alto relógio holandês. A caixa tinha mais de oito pés de altura, feita de uma madeira vermelho-escura, que não era mogno, curiosamente embutida em prata. Não era uma peça de mobiliário comum. Cerca de cem anos atrás, floresceu na cidade de Brunswick um relojoeiro chamado Cary, artífice industrioso e hábil. Poucas casas abastadas daquele trecho da costa deixavam de possuir um relógio de Cary. Mas o relógio de Tia Gertrude já marcava as horas e os minutos dois séculos inteiros antes de o artesão de Brunswick nascer. Estava em funcionamento quando Guilherme, o Taciturno, rompeu os diques para socorrer Leiden.[^nt2] O nome do fabricante, Jan Lipperdam, e a data, 1572, ainda eram legíveis em largas letras e algarismos negros que atravessavam todo o mostrador. As obras-primas de Cary pareciam plebeias e recentes ao lado daquele antigo aristocrata. A lua holandesa, rechonchuda e alegre, feita para exibir as fases sobre uma paisagem de moinhos de vento e pôlderes, fora pintada com perícia. Mão habilidosa havia talhado o ornamento sombrio no topo: uma caveira traspassada por uma espada de dois gumes. Como todos os relógios do século XVI, não tinha pêndulo. Um simples escape de Van Wyck regulava a descida dos pesos até o fundo da caixa alta.
 
-Mas esses pesos nunca se moviam. Ano após ano, quando Harry e eu voltávamos ao Maine, encontrávamos os ponteiros do velho relógio apontando para as três e quinze, exatamente como estavam quando os vimos pela primeira vez. A lua gorducha permanecia perpetuamente no quarto minguante, tão imóvel quanto a caveira acima dela. Havia um mistério naquele mecanismo silenciado e nos ponteiros paralisados. Tia Gertrude nos dizia que o relógio nunca mais funcionara desde que um raio o atingira; e nos mostrava um buraco negro na lateral da caixa, perto do topo, com uma fenda aberta que descia por vários palmos. Essa explicação não nos convencia. Não justificava a rispidez com que ela recusou nossa proposta de chamar o relojoeiro da vila, nem sua singular agitação no dia em que flagrou Harry sobre uma escada, com uma chave emprestada na mão, prestes a testar por conta própria a vitalidade suspensa do relógio.
+Mas esses pesos nunca se moviam. Ano após ano, quando Harry e eu voltávamos ao Maine, encontrávamos os ponteiros do velho relógio apontando para as três e quinze, exatamente como estavam quando os vimos pela primeira vez. A lua gorducha permanecia perpetuamente no quarto minguante, tão imóvel quanto a caveira acima dela. Havia um mistério naquele mecanismo silenciado e nos ponteiros paralisados. Tia Gertrude nos dizia que o relógio nunca mais funcionara desde que um raio o atingira; e nos mostrava um buraco negro na lateral da caixa, perto do topo, com uma fenda aberta que descia por vários pés. Essa explicação não nos convencia. Não justificava a rispidez com que ela recusou nossa proposta de chamar o relojoeiro da vila, nem sua singular agitação no dia em que flagrou Harry sobre uma escada, com uma chave emprestada na mão, prestes a testar por conta própria a vitalidade suspensa do relógio.
 
 Certa noite de agosto, já saídos da infância, acordei com um ruído no corredor. Sacudi meu primo.
 
@@ -28,7 +28,7 @@ Vimos uma coisa estranha.
 
 Tia Gertrude estava de pé sobre uma cadeira diante do velho relógio, tão espectral em sua camisola branca e touca de dormir branca quanto um dos choupos coberto de neve. Aconteceu de o assoalho ranger de leve sob nossos pés. Ela se virou num movimento brusco, perscrutando intensamente a escuridão e erguendo uma vela na nossa direção, de modo que a luz incidiu em cheio sobre seu rosto pálido. Parecia muitos anos mais velha do que quando lhe desejara boa-noite. Por alguns instantes permaneceu imóvel, exceto pelo braço trêmulo que sustentava a vela no alto. Depois, evidentemente tranquilizada, pousou a vela numa prateleira e voltou-se novamente para o relógio.
 
-Vimos então a velha senhora retirar uma chave de trás do mostrador e começar a dar corda nos pesos. Podíamos ouvir sua respiração, rápida e curta. Apoiou uma mão de cada lado da caixa e aproximou o rosto do mostrador, como se o submetesse a um exame ansioso. Permaneceu nessa atitude por um longo tempo. Ouvimo-la soltar um suspiro de alívio, e ela virou-se meio de lado para nós por um instante. Jamais esquecerei a expressão de alegria selvagem que transfigurou suas feições naquele momento.
+Vimos então a velha senhora retirar uma chave de trás do mostrador e começar a dar corda nos pesos. Podíamos ouvir sua respiração, rápida e curta. Apoiou uma mão de cada lado da caixa e aproximou o rosto do mostrador, como se o submetesse a um exame ansioso. Permaneceu nessa atitude por um longo tempo. Ouvimo-la soltar um suspiro de alívio, e ela voltou-se meio de lado na nossa direção por um instante. Jamais esquecerei a expressão de alegria selvagem que transfigurou suas feições naquele momento.
 
 Os ponteiros do relógio estavam se movendo — estavam se movendo para trás.
 
@@ -40,7 +40,7 @@ De repente, ela recuou com um grito súbito. O relógio havia parado. Vimos seu 
 
 O testamento de Tia Gertrude deixou para mim suas ações de bancos e companhias de gás, imóveis, títulos ferroviários e apólices municipais, e deu o relógio a Harry. Na ocasião, julgamos ser uma partilha muito desigual, ainda mais surpreendente porque meu primo sempre parecera o favorito. Meio a sério, meio por brincadeira, fizemos um exame minucioso do antigo relógio, batendo na caixa de madeira em busca de gavetas secretas e até sondando o mecanismo nada complicado com uma agulha de tricô, para verificar se nossa excêntrica parenta não teria escondido ali algum codicilo ou documento que mudasse o rumo das coisas. Não encontramos nada.
 
-Havia no testamento uma cláusula prevendo nossa educação na Universidade de Leiden. Deixamos a escola militar onde havíamos aprendido um pouco de teoria da guerra — e bastante da arte de marchar empertigados — e embarcamos sem demora. O relógio foi conosco. Em poucos meses, estava instalado num canto de nosso quarto na Breede Straat.
+Havia no testamento uma cláusula prevendo nossa educação na Universidade de Leiden. Deixamos a escola militar onde havíamos aprendido um pouco de teoria da guerra — e bastante da arte de ficar perfilados com o nariz sobre os calcanhares — e embarcamos sem demora. O relógio foi conosco. Em poucos meses, estava instalado num canto de nosso quarto na Breede Straat.
 
 A obra do engenho de Jan Lipperdam, assim restituída ao seu ar natal, continuava a marcar as três e quinze com sua antiga fidelidade. O autor do relógio jazia sob a terra havia quase trezentos anos. A perícia somada de seus sucessores no ofício em Leiden não conseguiu fazê-lo andar nem para a frente nem para trás.
 
@@ -76,7 +76,7 @@ A chuva batia contra as vidraças numa noite de outono do nosso terceiro ano em 
 
 — Não compreende o retorno do Em-Si a Si Mesmo através do seu Outro? — disse ele, sorrindo. — Bem, um dia há de compreender.
 
-Harry estava calado e preocupado. Seu mutismo acabou contagiando até o professor. A conversa esmoreceu, e ficamos longo tempo sem trocar palavra. De quando em quando, um relâmpago clarava o céu, seguido de trovões distantes.
+Harry estava calado e preocupado. Seu mutismo acabou contagiando até o professor. A conversa esmoreceu, e ficamos longo tempo sem trocar palavra. De quando em quando, um relâmpago clareava o céu, seguido de trovões distantes.
 
 — Seu relógio não anda — observou de súbito o professor. — Ele já andou alguma vez?
 
@@ -98,7 +98,7 @@ Um trovão mais seco interrompeu as especulações do professor.
 
 — Mas — interpus — sabemos que, no que nos diz respeito, o...
 
-— Sabemos! — exclamou Van Stopp com escárnio crescente. — Sua inteligência não tem asas. Você segue o rastro de Comte[^nt4] e sua ninhada viscosa de seres rastejantes. Fala com espantosa segurança de sua posição no universo. Parece imaginar que sua miserável individualidade tem um ponto de apoio firme no Absoluto. No entanto, vai para a cama esta noite e sonha, trazendo à existência, homens, mulheres, crianças, animais do passado ou do futuro. Como sabe que, neste exato instante, você mesmo, com toda a sua presunção de pensamento do século XIX, é mais do que a criatura de um sonho do futuro, sonhado, digamos, por algum filósofo do século XVI? Como sabe que é mais do que a criatura de um sonho do passado, sonhado por algum hegeliano do século XXVI? Como sabe, rapaz, que não se desvanecerá no século XVI ou no ano de 2060 no instante em que o sonhador despertar?
+— Sabemos! — exclamou Van Stopp com escárnio crescente. — Sua inteligência não tem asas. Você segue o rastro de Comte[^nt4] e sua ninhada viscosa de seres rastejantes. Fala com espantosa segurança de sua posição no universo. Parece imaginar que sua miserável individualidade tem um ponto de apoio firme no Absoluto. No entanto, vai para a cama esta noite e, em sonho, traz à existência homens, mulheres, crianças e animais do passado ou do futuro. Como sabe que, neste exato instante, você mesmo, com toda a sua presunção de pensamento do século XIX, é mais do que a criatura de um sonho do futuro, sonhado, digamos, por algum filósofo do século XVI? Como sabe que é mais do que a criatura de um sonho do passado, sonhado por algum hegeliano do século XXVI? Como sabe, rapaz, que não se desvanecerá no século XVI ou no ano de 2060 no instante em que o sonhador despertar?
 
 Não havia resposta para aquilo, pois era metafísica sólida. Harry bocejou. Levantei-me e fui até a janela. O Professor Van Stopp aproximou-se do relógio.
 
@@ -122,7 +122,7 @@ Ele havia dado corda no relógio. Os ponteiros giravam pelo mostrador da direita
 
 O ribombar do trovão soava como pesado canhoneio. O clarão do relâmpago parecia o brilho constante de um incêndio. Com as mãos sobre os olhos, Harry e eu nos precipitamos noite adentro.
 
-Sob um céu rubro, pessoas apressavam-se em direção ao *Stadthuis*. Chamas na direção da torre romana anunciavam que o coração da cidade ardia. Os rostos dos que víamos eram esquálidos e emaciados. De todos os lados captávamos frases soltas de queixa ou desespero.
+Sob um céu rubro, pessoas apressavam-se rumo ao *Stadthuis*. Chamas para os lados da torre romana anunciavam que o coração da cidade ardia. Os rostos dos que víamos eram esquálidos e emaciados. De todos os lados captávamos frases soltas de queixa ou desespero.
 
 — Carne de cavalo a dez xelins a libra — dizia um —, e o pão a dezesseis xelins.
 
@@ -140,7 +140,7 @@ Uma multidão excitada cercou imediatamente o homem que falava.
 
 — Mas e a frota? — gritaram.
 
-— A frota está encalhada no pôlder de Greenway. Boisot pode virar o único olho que tem para o mar à espera de vento até que a fome e a peste carreguem cada filho de mãe aqui dentro, e sua arca não avançará um comprimento de corda. Morte pela peste, morte pela fome, morte pelo fogo e pelos mosquetes — eis o que o burgomestre nos oferece em troca de glória para si e de um reino para Orange.
+— A frota está encalhada no pôlder de Greenway. Boisot pode virar o único olho que tem para o mar à espera de vento até que a fome e a peste carreguem cada filho de Deus aqui dentro, e sua arca não avançará um comprimento de corda. Morte pela peste, morte pela fome, morte pelo fogo e pelos mosquetes — eis o que o burgomestre nos oferece em troca de glória para si e de um reino para Orange.
 
 — Ele nos pede — disse um cidadão resoluto — que resistamos apenas mais vinte e quatro horas e que, enquanto isso, oremos por um vento vindo do mar.
 
@@ -166,7 +166,7 @@ Havia tumulto na praça do mercado. O incêndio que lavrava além da igreja e a 
 
 Um homem alto, meia cabeça mais alto do que qualquer dos burgueses que o enfrentavam, e de tez tão morena que nos perguntamos como poderia ser o pai de Gertruyd, ouviu a ameaça em silêncio. Quando o burgomestre falou, a turba escutou-o a contragosto.
 
-— O que me pedem, meus amigos? Que quebremos nosso juramento e entreguemos Leiden aos espanhóis? Isso significa condenar-nos a um destino muito mais horrível do que a fome. Devo manter o juramento! Matem-me, se assim o quiserem. Só posso morrer uma vez, seja por suas mãos, pelas do inimigo ou pela mão de Deus. Morramos de fome, se for preciso, acolhendo a fome porque ela vem antes da desonra. Suas ameaças não me abalam; minha vida está à disposição de vocês. Tomem minha espada, cravem-na em meu peito e repartam minha carne entre vocês para aplacar a fome. Enquanto eu permanecer vivo, não esperem rendição.[^nt5]
+— O que me pedem, meus amigos? Que quebremos nosso juramento e entreguemos Leiden aos espanhóis? Isso significa condenar-nos a um destino muito mais horrível do que a fome. Hei de manter o juramento! Matem-me, se assim o quiserem. Só posso morrer uma vez, seja por suas mãos, pelas do inimigo ou pela mão de Deus. Morramos de fome, se for preciso, acolhendo a fome porque ela vem antes da desonra. Suas ameaças não me abalam; minha vida está à disposição de vocês. Tomem minha espada, cravem-na em meu peito e repartam minha carne entre vocês para aplacar a fome. Enquanto eu permanecer vivo, não esperem rendição.[^nt5]
 
 Fez-se silêncio outra vez enquanto a multidão hesitava. Depois ergueram-se murmúrios ao nosso redor. Acima deles ressoou a voz límpida da moça cuja mão Harry ainda segurava — desnecessariamente, pareceu-me.
 
@@ -190,7 +190,7 @@ Ele lançou-me um olhar penetrante e partiu a passos largos, sem tentar acalmar 
 
 Foi uma corrida apertada de quase meia milha até o baluarte em questão. Quando chegamos ao Portão das Vacas, eis o que vimos:
 
-Uma grande abertura, onde antes houvera a muralha, escancarada para os campos pantanosos além; no fosso, lá fora e embaixo, uma confusão de rostos voltados para cima, de homens que lutavam como demônios para tomar a brecha e ora ganhavam alguns passos, ora eram repelidos; sobre o baluarte despedaçado, um punhado de soldados e burgueses formando uma muralha viva onde a alvenaria falhara; talvez o dobro de mulheres e moças fornecendo pedras aos defensores e baldes de água fervente, além de piche, óleo e cal virgem, algumas delas arremessando arcos alcatroados em chamas sobre o pescoço dos espanhóis no fosso; meu primo Harry liderando e dirigindo os homens; a filha do burgomestre, Gertruyd, encorajando e inspirando as mulheres.
+Uma grande abertura, onde antes houvera a muralha, escancarada para os campos pantanosos além; no fosso, lá fora e embaixo, uma confusão de rostos voltados para cima, de homens que lutavam como demônios para tomar a brecha e ora ganhavam alguns passos, ora eram repelidos; sobre o baluarte despedaçado, um punhado de soldados e burgueses formando uma muralha viva onde a alvenaria falhara; talvez o dobro de mulheres e moças levando pedras e baldes de água fervente aos defensores, além de piche, óleo e cal virgem, algumas delas arremessando arcos alcatroados em chamas sobre o pescoço dos espanhóis no fosso; meu primo Harry liderando e dirigindo os homens; a filha do burgomestre, Gertruyd, encorajando e inspirando as mulheres.
 
 Mas o que me chamou a atenção mais do que qualquer outra coisa foi a atividade frenética de uma pequena figura vestida de negro que, com uma concha enorme, despejava chumbo derretido sobre a cabeça dos assaltantes. Quando se voltou para a fogueira e o caldeirão que lhe forneciam munição, suas feições ficaram inteiramente iluminadas. Soltei um grito de surpresa: o homem que despejava o chumbo derretido era o Professor Van Stopp.
 
@@ -202,7 +202,7 @@ O Burgomestre Van der Werf virou-se com minha exclamação súbita.
 
 O combate na brecha terminou quase antes de termos tempo de compreender a situação. Os espanhóis, que haviam derrubado a muralha de tijolo e pedra, encontraram uma muralha viva inexpugnável. Não conseguiram sequer manter sua posição no fosso; foram rechaçados para a escuridão. Nesse momento senti uma dor aguda no braço esquerdo. Algum projétil perdido devia ter-me atingido enquanto assistíamos à luta.
 
-— Quem realizou este feito? — perguntou o burgomestre. — Quem ficou de guarda no hoje enquanto o resto de nós forçava olhos tolos na direção do amanhã?
+— Quem realizou este feito? — perguntou o burgomestre. — Quem ficou de guarda no hoje enquanto o resto de nós, tolos, forçava a vista em direção ao amanhã?
 
 Gertruyd van der Werf adiantou-se orgulhosamente, conduzindo meu primo.
 
@@ -220,7 +220,7 @@ Mas, embora ele apertasse minha mão com calor, sua outra mão continuava segura
 
 Três dias depois, eu estava sentado, com um braço enfaixado, no meu lugar habitual na sala de aulas de Van Stopp. O assento ao meu lado estava vazio.
 
-— Muito ouvimos falar — disse o professor hegeliano, lendo de um caderno em seu tom seco e apressado de costume — sobre a influência do século XVI sobre o século XIX. Nenhum filósofo, até onde sei, estudou a influência do século XIX sobre o século XVI. Se a causa produz o efeito, nunca o efeito induz a causa? Será que a lei da hereditariedade, ao contrário de todas as outras leis deste universo de mente e matéria, opera em uma única direção? Deve o descendente tudo ao antepassado, e o antepassado nada ao descendente? O destino, que pode apoderar-se de nossa existência e, para seus próprios fins, levar-nos longe no futuro, nunca nos carrega de volta ao passado?
+— Muito ouvimos falar — disse o professor hegeliano, lendo de um caderno em seu tom seco e apressado de costume — sobre a influência do século XVI sobre o século XIX. Nenhum filósofo, até onde sei, estudou a influência do século XIX sobre o século XVI. Se a causa produz o efeito, o efeito nunca induz a causa? Será que a lei da hereditariedade, ao contrário de todas as outras leis deste universo de mente e matéria, opera em uma única direção? Deve o descendente tudo ao antepassado, e o antepassado nada ao descendente? O destino, que pode apoderar-se de nossa existência e, para seus próprios fins, levar-nos longe no futuro, nunca nos carrega de volta ao passado?
 
 Voltei para o meu quarto na Breede Straat, onde minha única companhia era o relógio silencioso.
 

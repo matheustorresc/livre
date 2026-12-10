@@ -38,3 +38,7 @@
   - Adotada a grafia moderna `Leiden` (em vez de `Leyden`) para o nome da cidade; mantidos os nomes de ruas em holandês (`Breede Straat`, `Rapenburg Straat`) e `*Stadthuis*` em itálico com nota.
   - Adicionadas 5 notas de tradução (`N.T.`) breves para referências históricas e filosóficas (Dafne, Cerco de Leiden, *Stadthuis*, Auguste Comte, discurso de Van der Werf).
   - Mantida a data `1632` do navio *Ann* e `2060` na fala de Van Stopp, preservando a letra original de Mitchell.
+- **Revisão (Passagens 1, 2 e 3 concluídas):**
+  - Uniformizadas as medidas imperiais (`oito pés`, `vários pés`, `meia milha`, `libra`) conforme o guia de estilo.
+  - Recuperada a imagem humorística original da escola militar (*"standing with our noses over our heels"* → *"ficar perfilados com o nariz sobre os calcanhares"*).
+  - Corrigido erro de digitação (`clarava` → `clareava`) e refinadas fluência, repetições e força retórica nos diálogos.

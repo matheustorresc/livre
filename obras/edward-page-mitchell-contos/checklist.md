@@ -12,7 +12,7 @@
 | Arquivo | Título | Tradução | Rev. 1 (Cotejo) | Rev. 2 (Fluência) | Rev. 3 (Prova) |
 | :--- | :--- | :---: | :---: | :---: | :---: |
 | `00-nota-do-tradutor.md` | Nota do Tradutor | [x] | [ ] | [ ] | [ ] |
-| `01-o-relogio-que-andava-para-tras.md` | O Relógio que Andava para Trás | [x] | [ ] | [ ] | [ ] |
+| `01-o-relogio-que-andava-para-tras.md` | O Relógio que Andava para Trás | [x] | [x] | [x] | [x] |
 | `02-o-homem-sem-corpo.md` | O Homem Sem Corpo | [ ] | [ ] | [ ] | [ ] |
 | `03-o-homem-mais-capaz-do-mundo.md` | O Homem Mais Capaz do Mundo | [ ] | [ ] | [ ] | [ ] |
 | `04-o-homem-de-cristal.md` | O Homem de Cristal | [ ] | [ ] | [ ] | [ ] |
