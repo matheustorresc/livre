@@ -30,4 +30,11 @@
 ## 4. Dúvidas e Escolhas por Conto
 
 ### 01 — O Relógio que Andava para Trás (*The Clock That Went Backward*)
-- *Em aberto — registrar decisões durante a tradução.*
+- **Erros de OCR detectados no texto-fonte (Gutenberg Australia) e corrigidos na tradução:**
+  - `She rested a band on either side of the case` → `hand` ("Apoiou uma mão de cada lado da caixa").
+  - `Gertruyd van der Wert` → `Gertruyd van der Werf` (confirmado pelas demais ocorrências no próprio conto).
+  - `Compte` → `Comte` (Auguste Comte, com breve N.T.).
+- **Escolhas editoriais:**
+  - Adotada a grafia moderna `Leiden` (em vez de `Leyden`) para o nome da cidade; mantidos os nomes de ruas em holandês (`Breede Straat`, `Rapenburg Straat`) e `*Stadthuis*` em itálico com nota.
+  - Adicionadas 5 notas de tradução (`N.T.`) breves para referências históricas e filosóficas (Dafne, Cerco de Leiden, *Stadthuis*, Auguste Comte, discurso de Van der Werf).
+  - Mantida a data `1632` do navio *Ann* e `2060` na fala de Van Stopp, preservando a letra original de Mitchell.
