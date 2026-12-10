@@ -1,0 +1,28 @@
+---
+title: "Título da Obra em Português"
+subtitle: "Subtítulo (opcional)"
+author:
+  - "Nome do Autor Original"
+translator: "Seu Nome"
+lang: pt-BR
+date: "2026"
+rights: "Tradução em português do Brasil licenciada sob CC BY-SA 4.0. Obra original em domínio público."
+publisher: "Projeto Livre"
+description: "Breve sinopse da obra para metadados do eBook."
+keywords:
+  - domínio público
+  - tradução inédita
+  - literatura em língua inglesa
+
+# Referência bibliográfica da edição-base (uso editorial e ficha técnica)
+original_title: "Original Title in English"
+original_year: 1890
+author_death_year: 1935
+source_edition: "Ex.: Project Gutenberg #XXXXX / Primeira edição, Londres, 1890"
+source_url: "https://..."
+
+# Configurações de exportação Pandoc (EPUB / PDF)
+toc: true
+toc-title: "Sumário"
+# cover-image: "capa.jpg" # Descomente se adicionar uma capa na pasta da obra
+---

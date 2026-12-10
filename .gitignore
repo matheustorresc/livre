@@ -1,0 +1,12 @@
+# Arquivos temporários e do sistema
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.tmp
+
+# Saídas intermediárias de LaTeX / Pandoc
+*.aux
+*.log
+*.out
+*.toc
