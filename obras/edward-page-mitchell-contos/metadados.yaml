@@ -1,0 +1,29 @@
+---
+title: "O Relógio que Andava para Trás e Outros Contos"
+subtitle: "Contos Pioneiros de Ficção Científica (1877–1881)"
+author:
+  - "Edward Page Mitchell"
+translator: "Matheus"
+lang: pt-BR
+date: "2026"
+rights: "Tradução em português do Brasil licenciada sob CC BY-SA 4.0. Obras originais em domínio público."
+publisher: "Projeto Livre"
+description: "Seleção de quatro contos pioneiros de ficção científica publicados originalmente no jornal The New York Sun entre 1877 e 1881 por Edward Page Mitchell, antecipando temas como viagem no tempo, teletransporte, inteligência artificial e invisibilidade."
+keywords:
+  - domínio público
+  - tradução inédita
+  - ficção científica
+  - Edward Page Mitchell
+  - contos
+
+# Referência bibliográfica das edições-base
+original_title: "Selected Science Fiction Stories (The Clock That Went Backward; The Man Without a Body; The Ablest Man in the World; The Crystal Man)"
+original_year: "1877–1881"
+author_death_year: 1927
+source_edition: "Publicações originais no The New York Sun (1877–1881), via Project Gutenberg Australia (eBook #0602521h)"
+source_url: "https://gutenberg.net.au/ebooks06/0602521h.html"
+
+# Configurações de exportação Pandoc (EPUB / PDF)
+toc: true
+toc-title: "Sumário"
+---

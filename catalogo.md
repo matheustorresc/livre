@@ -17,7 +17,14 @@ Painel central para acompanhar obras em triagem, em tradução, em revisão e co
 
 | Código | Autor(a) | Título Original | Ano | Gênero | Domínio Público (BR) | Inédita em PT-BR? | Status | Pasta |
 | :--- | :--- | :--- | :---: | :--- | :---: | :---: | :--- | :--- |
-| `001` | *Exemplo: Vernon Lee* | *Hauntings* | 1890 | Contos / Gótico | A verificar | A verificar | Triagem | — |
+| `001` | Edward Page Mitchell | *Contos Pioneiros de Ficção Científica* (seleção) | 1877–1881 | Ficção Científica / Contos | Sim (m. 1927) | A confirmar (BN/CBL) | Em tradução | `obras/edward-page-mitchell-contos` |
+| `002` | Edwin Lester Arnold | *Lieut. Gullivar Jones: His Vacation* | 1905 | Ficção Científica / Planetary Romance | Sim (m. 1935) | Triagem inicial OK | Triagem | — |
+| `003` | Austin Hall & Homer Eon Flint | *The Blind Spot* | 1921 | Pulp / Ficção Científica | Sim (m. 1933 / 1924) | Triagem inicial OK | Triagem | — |
+| `004` | Otis Adelbert Kline | *The Planet of Peril* | 1929 | Pulp / Sword-and-Planet | Sim (m. 1946) | Triagem inicial OK | Triagem | — |
+| `005` | J. U. Giesy | *Palos of the Dog Star Pack* | 1918 | Pulp / Sword-and-Planet | Sim (m. 1948) | Triagem inicial OK | Triagem | — |
+| `006` | Garrett P. Serviss | *Edison's Conquest of Mars* | 1898 | Ficção Científica / Proto-Space Opera | Sim (m. 1929) | Triagem inicial OK | Triagem | — |
+| `007` | George Griffith | *A Honeymoon in Space* | 1901 | Ficção Científica Vitoriana | Sim (m. 1906) | Triagem inicial OK | Triagem | — |
+| `008` | John Jacob Astor IV | *A Journey in Other Worlds* | 1894 | Ficção Científica Futurista | Sim (m. 1912) | Triagem inicial OK | Triagem | — |
 
 ---
 
@@ -27,4 +34,7 @@ Registrar aqui obras pesquisadas que acabaram descartadas por já possuírem tra
 
 | Autor(a) | Título Original | Motivo do Descarte | Referência / Editora encontrada | Data |
 | :--- | :--- | :--- | :--- | :---: |
-| — | — | — | — | — |
+| Philip Francis Nowlan | *Armageddon 2419 A.D.* | Já traduzida no Brasil | Ed. Dracaena (2012) / Novo Século (2022) | 2026-12-10 |
+| David Lindsay | *A Voyage to Arcturus* | Já traduzida no Brasil | *Uma Jornada para Arcturus*, Ed. Escotilha / Novo Século | 2026-12-10 |
+| Francis Stevens | *The Heads of Cerberus* | Já traduzida no Brasil | *As Cabeças de Cérbero*, Ed. Tirolês (2025) | 2026-12-10 |
+| Francis Stevens | *The Citadel of Fear* | Já traduzida no Brasil | Edições independentes recentes (*A Cidadela do Medo*) | 2026-12-10 |

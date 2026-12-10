@@ -51,7 +51,7 @@ exportar_epub() {
     --metadata-file="$METADADOS" \
     --css="$CSS_FILE" \
     --toc \
-    --epub-chapter-level=1 \
+    --split-level=1 \
     -o "$out_file" \
     "${CAPITULOS[@]}"
   echo "EPUB gerado com sucesso."
@@ -83,7 +83,7 @@ exportar_pdf() {
       --css="$CSS_FILE" \
       --toc \
       -o "$out_file" \
-      "${CAPITULOS[@]}"
+      "${CAPITULOS[@]}" && echo "PDF gerado com sucesso."
   else
     pandoc \
       --metadata-file="$METADADOS" \
@@ -95,9 +95,8 @@ exportar_pdf() {
       -V fontsize=11pt \
       -V lang=pt-BR \
       -o "$out_file" \
-      "${CAPITULOS[@]}"
+      "${CAPITULOS[@]}" && echo "PDF gerado com sucesso."
   fi
-  echo "PDF gerado com sucesso."
 }
 
 case "$FORMATO" in
