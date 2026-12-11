@@ -5,6 +5,15 @@ site_dir: site
 theme:
   name: material
   language: pt-BR
+  palette:
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Mudar para o tema claro
+    - scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Mudar para o tema escuro
 markdown_extensions:
   - footnotes
   - attr_list
