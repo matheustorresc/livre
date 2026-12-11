@@ -17,6 +17,11 @@ theme:
 markdown_extensions:
   - footnotes
   - attr_list
+plugins:
+  - search:
+      lang: pt
+  - minify:
+      minify_html: true
 nav:
   - Início: index.md
   - Nota do Tradutor: contos/00-nota-do-tradutor.md
