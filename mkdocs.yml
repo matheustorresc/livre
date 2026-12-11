@@ -1,5 +1,5 @@
-site_name: Projeto Livre — Contos de Edward Page Mitchell
-site_description: Tradução inédita em PT-BR de contos pioneiros de ficção científica (domínio público).
+site_name: Projeto Livre
+site_description: Traduções inéditas para o português do Brasil de obras em domínio público.
 docs_dir: site-src
 site_dir: site
 theme:

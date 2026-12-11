@@ -19,26 +19,24 @@ cp "$OBRA"/saida/*.epub site-src/downloads/ 2>/dev/null || true
 cp "$OBRA"/saida/*.pdf site-src/downloads/ 2>/dev/null || true
 
 cat > site-src/index.md <<'MD'
-# O Relógio que Andava para Trás e Outros Contos
+# Projeto Livre
 
-**Edward Page Mitchell** (1852–1927) — *Contos pioneiros de ficção científica (1877–1881)*
+Traduções **inéditas** para o português do Brasil de obras em **domínio público**, originalmente escritas em língua inglesa.
 
-Tradução inédita para o português do Brasil. Os textos originais estão em domínio público.
+## Obras
 
-## Contos
+### O Relógio que Andava para Trás e Outros Contos
+*Edward Page Mitchell (1852–1927) — contos pioneiros de ficção científica (1877–1881)*
 
 - [Nota do Tradutor](contos/00-nota-do-tradutor.md)
 - [O Relógio que Andava para Trás](contos/01-o-relogio-que-andava-para-tras.md)
+- [EPUB (versão preliminar)](downloads/edward-page-mitchell-contos.epub)
 
 *Os demais contos serão publicados à medida que forem revisados.*
 
-## Downloads
-
-- [EPUB (versão preliminar)](downloads/edward-page-mitchell-contos.epub)
-
 ## Licença
 
-Tradução licenciada sob [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br).
-Texto-fonte: *The New York Sun*, via [Project Gutenberg Australia](https://gutenberg.net.au/ebooks06/0602521h.html).
+Traduções licenciadas sob [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br). Os textos originais estão em domínio público.
+Texto-fonte de Mitchell: *The New York Sun*, via [Project Gutenberg Australia](https://gutenberg.net.au/ebooks06/0602521h.html).
 MD
 echo "site-src/ pronto."
