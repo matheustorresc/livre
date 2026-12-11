@@ -10,3 +10,8 @@ Thumbs.db
 *.log
 *.out
 *.toc
+
+# Site gerado
+site/
+site-src/
+.venv/

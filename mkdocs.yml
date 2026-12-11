@@ -1,0 +1,14 @@
+site_name: Projeto Livre — Contos de Edward Page Mitchell
+site_description: Tradução inédita em PT-BR de contos pioneiros de ficção científica (domínio público).
+docs_dir: site-src
+site_dir: site
+theme:
+  name: material
+  language: pt-BR
+markdown_extensions:
+  - footnotes
+  - attr_list
+nav:
+  - Início: index.md
+  - Nota do Tradutor: contos/00-nota-do-tradutor.md
+  - O Relógio que Andava para Trás: contos/01-o-relogio-que-andava-para-tras.md
