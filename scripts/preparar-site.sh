@@ -8,6 +8,7 @@ OBRA="obras/edward-page-mitchell-contos"
 PUBLICADOS=(
   00-nota-do-tradutor.md
   01-o-relogio-que-andava-para-tras.md
+  02-o-homem-sem-corpo.md
 )
 
 rm -rf site-src
@@ -30,6 +31,7 @@ Traduções **inéditas** para o português do Brasil de obras em **domínio pú
 
 - [Nota do Tradutor](contos/00-nota-do-tradutor.md)
 - [O Relógio que Andava para Trás](contos/01-o-relogio-que-andava-para-tras.md)
+- [O Homem Sem Corpo](contos/02-o-homem-sem-corpo.md)
 - [EPUB (versão preliminar)](downloads/edward-page-mitchell-contos.epub)
 
 *Os demais contos serão publicados à medida que forem revisados.*

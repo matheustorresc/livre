@@ -42,3 +42,21 @@
   - Uniformizadas as medidas imperiais (`oito pés`, `vários pés`, `meia milha`, `libra`) conforme o guia de estilo.
   - Recuperada a imagem humorística original da escola militar (*"standing with our noses over our heels"* → *"ficar perfilados com o nariz sobre os calcanhares"*).
   - Corrigido erro de digitação (`clarava` → `clareava`) e refinadas fluência, repetições e força retórica nos diálogos.
+
+### 02 — O Homem Sem Corpo (*The Man Without a Body*)
+- **Erros de OCR detectados no texto-fonte (Gutenberg Australia) e corrigidos na tradução:**
+  - `playtsyma` → `platysma` (*platisma interno*).
+  - `zygomatie major` → `zygomatic major` (*zigomático maior*).
+  - `Oedieneninus longpipes` / `Oedienenius longpipes` → `*Oedicnemus longipes*` (ave pernalta, hoje gênero *Burhinus*).
+  - `gray-headed porphyric` → `gray-headed porphyrio` (*pórfiro-de-cabeça-cinzenta*, *Porphyrio poliocephalus*).
+  - `spectrW analysis to Mind` → `spectrum/spectral analysis to Mind` (*análise espectral à Mente*).
+  - `on joy Street` → `na Joy Street` (confirmado pela ocorrência posterior no conto).
+  - `Manatus Americanus` → `*Manatus americanus*` (padronização taxonômica).
+- **Escolhas editoriais:**
+  - Mantido *glutinadores* (`glutinators`, presente na edição impressa original, possivelmente neologismo ou lapso de época para *bucinadores*), e mantidos o lapso original de Mitchell (`aparelho receptor` em Joy Street quando se tratava do transmissor) e a licença cômica das "asas/braços" da moa.
+  - Preservado o trocadilho `a man of parts` como `"um homem completo"` (duplo sentido de qualidades morais/intelectuais e integridade anatômica), o malapropismo do vigia `relic of morality` como `"relíquia da moralidade"`, e o jogo de palavras `recovering its gravity and its center of gravity` como `"recobrando simultaneamente a gravidade e o centro de gravidade"`.
+  - Adaptado o neologismo `Telepomp` / `telepomped` para `Telepompo` / `"telepompada"`, com nota de tradução sobre a etimologia grega.
+  - Adicionadas 6 notas de tradução (`N.T.`) breves (Museu do Arsenal, *Trustees' Days*, Wilkie Collins / *The Law and the Lady*, Professor Dummkopf / *The Soul Spectroscope*, Telepompo e *The Ramble*).
+- **Revisão (Passagens 1, 2 e 3 concluídas):**
+  - Recuperado o adjetivo omitido no primeiro rascunho (`infernal little` → `pequeno e infernal`), uniformizado o termo `vigia` e ajustado `molho de chaves` e `espiritualistas` (mais fiel ao espiritualismo anglo-americano de 1877).
+  - Refinadas fluência, pontuação de diálogos, variedade de verbos dicendi e eliminação de repetições próximas (`feição`/`feições`, `maldito`, `aposento`).
